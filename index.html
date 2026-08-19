@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Convite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/index.css">
+</head>
+
+<body>
+  <div id="app">
+    <aside>
+      <div class="aside-container">
+        <header>
+          <img src="./assets/icons/emoji.svg" alt="Party emoji">
+          <h1>Festivite</h1>
+          <p>Crie um convite digital para o seu evento</p>
+        </header>
+
+      </div>
+    </aside>
+    <main>
+      <div class="main-container">
+        <form action="#">
+          <h2>Crie seu convite</h2>
+          <fieldset id="sobre-evento">
+            <legend>
+              <img src="./assets/icons/calendar.svg" alt="calendario">Sobre o evento
+            </legend>
+
+            <div class="input-wrapper">
+              <label for="title">Titulo</label>
+              <input name="title" type="text" placeholder="Nome do evento">
+            </div>
+
+            <div class="input-wrapper-duo">
+              <div>
+                <label for="date-start">Inicio</label>
+                <input name="date-start" type="date">
+              </div>
+              <div>
+                <label for="date-end">Fim</label>
+                <input name="date-end" type="date">
+              </div>
+            </div>
+
+            <div class="input-wrapper-duo">
+              <div>
+                <label for="toggled-buttons">Inicio</label>
+                <div class="toggled-buttons">
+                  <button type="button">
+                    <img src="./assets/icons/building-2.svg" alt="">
+                    Presencial
+                  </button>
+                  <button>
+                    <img src="./assets/icons/video.svg" alt="">
+                    Online
+                  </button>
+                </div>
+              </div>
+              <div>
+                <label for="local">Local</label>
+                <input name="local" type="text" placeholder="Link ou endereço">
+              </div>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="description">Descriçao</label>
+              <textarea name="description" rows="4" cols="50"
+                placeholder="Escreva sobre os detalhes do evento"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>
+              <img src="./assets/icons/paintbrush-vertical.svg" alt="calendario">Personalização
+            </legend>
+
+            <p>Cor Principal</p>
+            <div class="cores">
+              <div>
+                <div class="brand-light"></div>
+              </div>
+              <div>
+                <div class="navy"></div>
+              </div>
+              <div>
+                <div class="purple"></div>
+              </div>
+              <div>
+                <div class="fuschia"></div>
+              </div>
+              <div>
+                <div class="pink"></div>
+              </div>
+              <div>
+                <div class="danger"></div>
+              </div>
+              <div>
+                <div class="orange"></div>
+              </div>
+              <div>
+                <div class="yellow"></div>
+              </div>
+              <div>
+                <div class="lime"></div>
+              </div>
+              <div>
+                <div class="green"></div>
+              </div>
+              <div>
+                <div class="cyan"></div>
+              </div>
+            </div>
+
+            <p>Tema do evento</p>
+            <div id="cards-tema">
+              <div class="card">
+                <img src="./assets/images/tema1.jpg" alt="">
+                <p>Aniversário</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema2.jpg" alt="">
+                <p>Infantil</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema3.jpg" alt="">
+                <p>Formatura</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema4.jpg" alt="">
+                <p>Casamento</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema5.jpg" alt="">
+                <p>Chá de bebê</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema6.jpg" alt="">
+                <p>Chá de panela</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema7.jpg" alt="">
+                <p>Carnaval</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema8.jpg" alt="">
+                <p>Páscoa</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema9.jpg" alt="">
+                <p>São João</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema10.jpg" alt="">
+                <p>Halloween</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema11.jpg" alt="">
+                <p>Natal</p>
+              </div>
+              <div class="card">
+                <img src="./assets/images/tema12.jpg" alt="">
+                <p>Outro</p>
+              </div>
+
+            </div>
+
+            <div class="input-wrapper-ts">
+              <div>
+                <label for="toggled-switch">Estilo</label>
+                <div>
+                  <label class="switch">
+                    <input type="checkbox" class=".input-reset">
+                    <span class="slider round"></span>
+                  </label>
+                  <p>Escuro</p>
+                </div>
+              </div>
+              <div id="file-input">
+                <label for="filedrop">Foto de capa</label>
+                <label id="drop-zone">
+                  <input type="file" id="file-input" multiple accept="image/*" />
+                </label>
+              </div>
+            </div>
+
+
+            <legend>
+              <img src="./assets/icons/contact.svg" alt="calendario">Dados para contato
+            </legend>
+
+            <div class="input-wrapper">
+              <label for="name">Nome</label>
+              <input name="name" type="text" placeholder="Nome completo" class="danger-boarder">
+              <div class="danger-container">
+                <img src="./assets/icons/circle-alert.svg" alt="">
+                <p class="danger-message">Campo obrigatório</p>
+              </div>
+            </div>
+
+            <div class="input-wrapper-duo">
+              <div>
+                <label for="email">E-mail</label>
+                <input name="email" type="text" placeholder="exemplo@email.com">
+              </div>
+              <div>
+                <label for="telefone">Telefone</label>
+                <input name="telefone" type="number" placeholder="(99) 99999-9999">
+              </div>
+            </div>
+
+            <div class="input-wrapper hl"></div>
+
+            <div class="input-wrapper">
+              <div class="terms">
+                <label class="cb-container">
+                  <input type="checkbox" checked="checked">
+                  <span class="checkmark"></span>
+                </label>
+                <p>Li e concordo com os <span class="brand-light-font">Termos e Condições</span> e com a <span
+                    class="brand-light-font">Política de Privacidade</span></p>
+              </div>
+              <div class="terms">
+                <label class="cb-container">
+                  <input type="checkbox" checked="checked">
+                  <span class="checkmark"></span>
+                </label>
+                <p>Aceito receber atualizações e promoções por e-mail</p>
+              </div>
+              <div class="terms">
+                <label class="cb-container">
+                  <input type="checkbox" checked="checked">
+                  <span class="checkmark"></span>
+                </label>
+                <p>Aceito receber atualizações e promoções por SMS</p>
+              </div>
+            </div>
+
+            <div class="input-wrapper">
+              <div id="generate-button">
+                <button type="button">
+                  <img src="./assets/icons/ticket.svg" alt="">
+                  Gerar convite
+                </button>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>

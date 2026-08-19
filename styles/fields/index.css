@@ -1,0 +1,29 @@
+@import url(../costum-toggleswitch.css);
+
+input,
+textarea,
+select {
+  appearance: none;
+  width: 100%;
+  border-radius: .5rem;
+  border: 1px solid var(--input-stroke);
+  padding: .75rem 1rem;
+  font: var(--body-md);
+  color: var(--input-placeholder);
+  background-color: var(--input-base);
+}
+
+input {
+  &:invalid {
+    border: 0.125rem solid var(--danger);
+  }
+}
+
+textarea {
+  resize: none;
+  height: 8.5rem;
+}
+
+.input-reset {
+  all: revert;
+}

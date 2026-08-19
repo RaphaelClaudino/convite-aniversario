@@ -1,0 +1,263 @@
+@import url(../styles/fields/index.css);
+
+h2 {
+  font: var(--h2);
+  color: var(--text-heading);
+  margin-bottom: 2.5rem;
+}
+
+fieldset {
+  border: none;
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+label {
+  font: var(--body-sm);
+  color: var(--text-body);
+  display: block;
+}
+
+legend {
+  font: var(--body-sm);
+  color: var(--text-body);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .75rem;
+}
+
+.input-wrapper div {
+  display: flex;
+}
+
+.input-wrapper .danger-message {
+  color: var(--danger);
+  font: var(--body-xs);
+}
+
+.input-wrapper-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+}
+
+.input-wrapper-duo div label {
+  margin-bottom: .75rem;
+}
+
+.input-wrapper-ts {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: .75rem;
+  margin: 1rem 0;
+}
+
+.input-wrapper-ts div div {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: .75rem;
+  padding: 1.25rem 0 1rem 0;
+}
+
+.input-wrapper-ts #file-input {
+  all: unset;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.input-wrapper-ts #file-input label {
+  padding-bottom: .75rem;
+}
+
+.input-wrapper-ts #file-input #drop-zone {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 3.5rem;
+}
+
+input[type="file"]::file-selector-button {
+  appearance: none;
+  background-color: var(--shape-button);
+  color: var(--text-heading);
+  font: var(--body-sm);
+  padding: .8rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.input-wrapper-ts #file-input #drop-zone {
+  height: 3.5rem;
+}
+
+.input-wrapper-date div label {
+  padding-bottom: .75rem;
+}
+
+.cores {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.cores div {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.cores div div {
+  border-radius: 50%;
+  border: 5px solid var(--input-stroke);
+}
+
+form p {
+  font: var(--body-sm);
+  color: var(--text-body);
+  display: block;
+}
+
+#cards-tema {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.card {
+  background-color: var(--shape-button);
+  border-radius: .5rem;
+  padding: .25rem;
+}
+
+.card img {
+  border-radius: .5rem;
+}
+
+.card p {
+  font: var(--body-sm);
+  color: var(--text-heading);
+  padding: .4rem;
+  text-align: center;
+}
+
+.toggled-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  width: 100%;
+  height: 3rem;
+  border: 1px solid var(--input-stroke);
+  background-color: var(--input-base);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: .2rem;
+  border-radius: .5rem;
+}
+
+.toggled-buttons button {
+  appearance: none;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  border: none;
+  border-radius: .3rem;
+  padding: .7rem;
+  font: var(--body-sm);
+  color: var(--text-heading);
+}
+
+.toggled-buttons button:nth-child(1) {
+  background-color: var(--shape-button);
+}
+
+.toggled-buttons button:nth-child(2) {
+  background-color: var(--input-base);
+}
+
+.toggled-buttons img {
+  width: 1rem;
+  aspect-ratio: 1/1;
+}
+
+.terms {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .5rem;
+}
+
+#generate-button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .3rem;
+  width: 100%;
+  height: 3rem;
+  display: grid;
+  padding: .2rem;
+  border-radius: .5rem;
+  margin-top: 2.25rem;
+}
+
+#generate-button button {
+  appearance: none;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  border: none;
+  border-radius: .3rem;
+  padding: .7rem;
+  background-color: var(--brand-dark);
+  font: var(--body-sm);
+  color: var(--text-heading);
+  width: 11rem;
+}
+
+.danger-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .3rem;
+}
+
+.file-input {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .3rem;
+  width: 100%;
+  height: 3rem;
+}
+
+.toggled-buttons input {
+  appearance: none;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  border: none;
+  border-radius: .3rem;
+  padding: .7rem;
+  font: var(--body-sm);
+  color: var(--text-heading);
+}
